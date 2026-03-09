@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1773014733 source:/home/zenith/Documents/c++ programming/HandsOnProjects/main.cpp
+	<iostream>
+	"Calculator.h"
+
+1773014733 /home/zenith/Documents/c++ programming/HandsOnProjects/Calculator.h
+
